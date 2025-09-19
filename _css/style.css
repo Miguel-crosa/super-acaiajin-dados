@@ -1,0 +1,71 @@
+body {
+    background-color: rgb(79, 12, 141);
+    background-image: url("../_imagens/goku.png");
+    background-position-x: right;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    color: #c9ab04;
+    text-align: center;
+    background-color: purple;
+    border: 2px dotted yellow;
+    border-radius: 12px;
+    font-family: cursive;
+}
+
+fieldset {
+    color: white;
+    border: 3px solid yellow;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+input {
+    width: 1200px;
+    height: 25px;
+    border-radius: 8px;
+    border: 0px;
+    text-align: left;
+}
+
+input[type=text]:hover,
+input[type=number]:hover {
+    cursor: pointer;
+}
+
+input[type=text]:focus,
+input[type=number]:focus {
+    background-color: lightpink;
+    outline: 0;
+    text-align: center;
+    scale: 1.05;
+    position: relative;
+    left: 18px;
+}
+
+select {
+    width: 400px;
+    height: 30px;
+    border-radius: 5px;
+}
+
+.radio {
+    width: 12px;
+    height: 12px;
+}
+
+textarea {
+    width: 1350px;
+    height: 120px;
+}
+
+input[type=button],
+input[type=submit],
+input[type=reset] {
+    width: 120px;
+    height: 50px;
+    background-color: blueviolet;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+}

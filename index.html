@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Superaçaiajin</title>
+    <link rel="stylesheet" href="_css/style.css">
+    <script src="_js/formulario2.js" defer></script>
+</head>
+
+<body>
+    <h1>FORMULARIO SUPERAÇAIAJIN</h1>
+
+    <form method="get" action="principal.html">
+
+        <fieldset>
+            <legend>Dados pessoais:</legend>
+            <p>Nome:</p>
+            <input type="text" name="nome" id="nome" required>
+            <p>Idade:</p>
+            <input type="number" name="idade" id="idade" required>
+            <p>Telefone:</p>
+            <input type="number" id="telefone" name="telefone" required>
+            <p>Endereço:</p>
+            <input type="text" id="endereco" name="endereco" required>
+            <p>Planeta de Origem:</p>
+            <select name="Planetas" id="planeta" required>
+                <option>Planeta Terra</option>
+                <option>Planeta Namekusei</option>
+                <option>Planeta Vegeta</option>
+                <option>Outros</option>
+            </select>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Dados Extras</legend>
+
+            <p>Raça do Universo 7 preferida:
+                <select id="raca" required>
+                    <option>Terráqueo</option>
+                    <option>Saiyajin</option>
+                    <option>Namekuseijin</option>
+                    <option>Kaioh</option>
+                    <option>Outros</option>
+                </select>
+            </p>
+
+            <p>Trabalho:
+                <input type="radio" class="radio" name="cargo"> Autonomo
+                <input type="radio" class="radio" name="cargo"> Empregado CLT
+                <input type="radio" class="radio" name="cargo"> Empresário
+                <input type="radio" class="radio" name="cargo"> Tipo Goku
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Seu açai é perfeito de que jeito?</legend>
+            <input type="checkbox" class="radio" name="adicao"> Puro
+            <input type="checkbox" class="radio" name="adicao"> Com banana
+            <input type="checkbox" class="radio" name="adicao"> Com Morango
+            <input type="checkbox" class="radio" name="adicao"> Com granola
+            <input type="checkbox" class="radio" name="adicao"> Tem gosto de terra
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Qual o tamanho preferido?</legend>
+            <input type="radio" class="radio" name="tamanho"> 500 ml
+            <input type="radio" class="radio" name="tamanho"> 300ml
+            <input type="radio" class="radio" name="tamanho"> 100ml
+            <input type="radio" class="radio" name="tamanho"> casquinha
+            <input type="radio" class="radio" name="tamanho"> Qual parte de eu gosto de terra voce não entendeu?
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <p>Observações:</p>
+            <textarea placeholder="Escreva suas observações...Eu gosto de açai porque..." required></textarea>
+        </fieldset>
+
+        <br><br>
+
+        <input type="submit" value="ENVIAR">
+        <input type="submit" value="LIMPAR">
+        <input type="button" value="Gerar JSON" onclick="json()">
+
+    </form>
+</body>
+
+</html>
